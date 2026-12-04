@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-alabaster: #FAF7F2;
+  --color-linen: #F2ECE4;
+  --color-obsidian: #171415;
+  --color-charcoal: #221D1F;
+  --color-rose-accent: #C43663;
+  --color-rose-dark: #A32950;
+  --color-studio-gold: #C69C5D;
+  --color-taupe: #6B625D;
+  --color-travertine: #E4DBD0;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+@keyframes slow-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-slow-spin {
+  animation: slow-spin 24s linear infinite;
+}
+
+.arch-frame {
+  border-radius: 999px 999px 16px 16px;
+}
